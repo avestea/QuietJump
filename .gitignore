@@ -1,0 +1,18 @@
+# Build output. `install.sh` builds here with -derivedDataPath.
+build/
+DerivedData/
+
+# Xcode per-user state: window positions, breakpoints, the last scheme you selected.
+# Nothing here is part of the project, and it changes on every launch.
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# macOS Finder metadata
+.DS_Store
+
+# Signing material must never be committed. The private key lives in the login keychain; these are
+# the intermediate files from creating the certificate (see README, "Recreating the certificate").
+*.p12
+*.pem
